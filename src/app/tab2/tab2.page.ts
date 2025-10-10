@@ -6,6 +6,7 @@ import { camera } from 'ionicons/icons';
 import { CommonModule } from '@angular/common';
 import { IonicModule } from '@ionic/angular';
 import { FormsModule } from '@angular/forms';
+import { Observable } from 'rxjs';
 
 @Component({
   selector: 'app-tab2',
@@ -18,10 +19,12 @@ export class Tab2Page {
   constructor(public photoService: PhotoService) {
     addIcons({ camera });
   }
-
+  
   addPhotoToGallery() {
     this.photoService.addNewToGallery();
   }
+ 
+
   async ngOnInit() {
     await this.photoService.loadSaved();
   }

@@ -12,5 +12,27 @@
       <ion-title size="large">Tab 4</ion-title>
     </ion-toolbar>
   </ion-header>
-  {{this.body[0].izena}}
+  <ion-grid class="a">
+<ion-row>
+
+  @for (dato of body; track body) {
+    <ion-card>
+      <ion-img [src]="dato.photo_base64" ></ion-img>
+      
+      <ion-card-header>
+        <ion-card-subtitle>{{dato.id}} {{dato.izena}}</ion-card-subtitle>
+        <ion-card-title>{{dato.photo_name}}</ion-card-title>
+        <ion-card-subtitle>Card Subtitle</ion-card-subtitle>
+      </ion-card-header>
+      
+      <ion-card-content>
+        {{dato.photo_geo}}
+      </ion-card-content>
+    </ion-card>
+  }
+</ion-row>
+  </ion-grid>
+  
+  
+  
 </ion-content>

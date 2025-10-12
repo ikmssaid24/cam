@@ -2,7 +2,7 @@ import {
   bootstrapLazy,
   promiseResolve,
   setNonce
-} from "./chunk-EHMLJ4OO.js";
+} from "./chunk-7PJF3TI3.js";
 import "./chunk-QHQP2P2Z.js";
 
 // node_modules/@ionic/pwa-elements/dist/esm/polyfills/index.js

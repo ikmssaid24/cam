@@ -21,7 +21,7 @@ export class Api {
   }
 
   deletePhotos(){
-    return this.http.delete(this.url+"delete/102")
+    return this.http.delete(this.url+"delete/112")
   }
 }
 

@@ -5,6 +5,7 @@ import { IonicModule } from '@ionic/angular';
 import { FormsModule } from '@angular/forms';
 import { Api } from '../services/api';
 import { PhotoService } from '../services/photo';
+import { Gps } from '../services/gps';
 
 @Component({
   selector: 'app-tab4',
@@ -13,9 +14,10 @@ import { PhotoService } from '../services/photo';
   imports: [IonHeader, IonToolbar, IonTitle, IonContent, CommonModule, IonicModule, FormsModule],
 })
 export class Tab4Page implements OnInit {
-  constructor(public api: Api, public photoservice: PhotoService) { }
+  constructor(public api: Api, public photoservice: PhotoService, public gps:Gps) { }
   fotos: any = undefined
   ngOnInit(): void {
+    this.gps.getLocation()
     this.fotos = this.api.getPhotos().subscribe({
       next: (fotos) => {
         this.body = fotos
@@ -36,7 +38,7 @@ this.api.deletePhotos().subscribe({
     izena: "mohamed",
     photo_base64: this.photoservice.photos[0].webviewPath,
     photo_name: "Una foto mas",
-    photo_geo: "39.673229861063625, -31.11416639205197"
+    photo_geo: ""+this.gps.latitud+" "+this.gps.longitud
   }
   body = [{
     id: Number,

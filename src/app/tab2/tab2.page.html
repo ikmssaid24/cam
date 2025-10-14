@@ -11,6 +11,11 @@
       <ion-title size="large">Camara</ion-title>
     </ion-toolbar>
   </ion-header>
+  <ion-item>
+    <ion-input label="Introduzca el nombre de la foto" placeholder="Enter text" [ngClass]="input"></ion-input>
+    <ion-button (click)="subirFoto()"></ion-button>
+  </ion-item>
+  {{a}}
   <ion-content>
      <ion-fab vertical="bottom" horizontal="center" slot="fixed">
     <ion-fab-button (click)="addPhotoToGallery()">

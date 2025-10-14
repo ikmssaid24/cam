@@ -13,7 +13,8 @@ import { Gps } from '../services/gps';
 })
 export class Tab3Page  implements OnInit {
   constructor(public gps:Gps) {}
+  coordenadas=""
   ngOnInit() {
-    this.gps.getLocation()
+    
   }
 }

@@ -15,6 +15,11 @@ import { Observable } from 'rxjs';
   imports: [IonHeader, IonToolbar, IonTitle, IonContent, IonFabButton, IonIcon, IonFab, CommonModule, IonicModule,FormsModule]
 })
 export class Tab2Page {
+subirFoto() {
+this.a+=this.input
+}
+input: string|undefined;
+a="";
 
   constructor(public photoService: PhotoService) {
     addIcons({ camera });

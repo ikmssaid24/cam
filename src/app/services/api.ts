@@ -13,7 +13,7 @@ export class Api {
   url="https://apiostalaritza.lhusurbil.eus/";
    
   getPhotos() {
-    return this.http.get<any>(this.url+"get/jon");
+    return this.http.get<any>(this.url+"get/mohamed");
   }
 
   postPhotos(data:any){
@@ -21,7 +21,7 @@ export class Api {
   }
 
   deletePhotos(){
-    return this.http.delete(this.url+"delete/84")
+    return this.http.delete(this.url+"delete/102")
   }
 }
 
